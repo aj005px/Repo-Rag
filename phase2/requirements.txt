@@ -1,0 +1,7 @@
+# Phase 2 runtime dependencies
+#
+# None. Phase 2 uses only the Python standard library so it can run offline on a
+# low-resource PC with no installation step.
+#
+# Optional development/test tool (not needed to run the app):
+#   pip install pytest

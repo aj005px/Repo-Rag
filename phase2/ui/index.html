@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RepoRAG Phase 2 — Offline Logic Mode</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">R2</span>
+        <div>
+          <h1>RepoRAG <span class="phase-tag">Phase 2</span></h1>
+          <p class="subtitle">
+            Offline rule-based assistant — no LLM. Network is used only for an
+            optional GitHub import.
+          </p>
+        </div>
+      </div>
+      <div class="status" id="status" title="Engine status">checking…</div>
+    </header>
+
+    <main class="layout">
+      <section class="chat-panel">
+        <div class="chat-log" id="chat-log" aria-live="polite">
+          <article class="msg bot">
+            <div class="msg-body">
+              <p>
+                Hello. I am the <strong>Phase 2</strong> assistant. I answer only
+                from a small verified knowledge base and I never guess.
+              </p>
+              <p>
+                Try: <button class="chip" data-fill="list repositories">list repositories</button>
+                <button class="chip" data-fill="how many files does Movie-Recommender have">how many files does Movie-Recommender have</button>
+                <button class="chip" data-fill="what are the limitations">what are the limitations</button>
+                <button class="chip" data-fill="help">help</button>
+              </p>
+              <p class="hint">
+                Import a repository on the right, then ask "show the structure of
+                owner/repo" or "explain file src/app.py in owner/repo".
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <form class="composer" id="composer" autocomplete="off">
+          <textarea
+            id="input"
+            rows="1"
+            placeholder="Ask about the indexed repositories or RepoRAG itself…"
+            maxlength="4000"
+          ></textarea>
+          <div class="composer-actions">
+            <button type="button" class="ghost" id="why-btn" title="Explain the last answer">Why?</button>
+            <button type="button" class="ghost" id="reset-btn" title="Start a new conversation">Reset</button>
+            <button type="submit" class="primary" id="send-btn">Send</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="side-panel">
+        <div class="card">
+          <h2>Add repository</h2>
+          <form class="import-form" id="import-url-form">
+            <label for="github-url">Public GitHub HTTPS URL</label>
+            <input
+              id="github-url"
+              type="url"
+              placeholder="https://github.com/owner/repo"
+              autocomplete="off"
+            />
+            <button type="submit" class="primary small">Import from GitHub</button>
+          </form>
+          <form class="import-form" id="import-folder-form">
+            <label for="folder-path">Local folder path (this machine)</label>
+            <input
+              id="folder-path"
+              type="text"
+              placeholder="/home/me/project"
+              autocomplete="off"
+            />
+            <button type="submit" class="ghost small">Import folder</button>
+          </form>
+          <form class="import-form" id="import-zip-form">
+            <label for="zip-path">Local ZIP path (this machine)</label>
+            <input
+              id="zip-path"
+              type="text"
+              placeholder="/home/me/project.zip"
+              autocomplete="off"
+            />
+            <button type="submit" class="ghost small">Import ZIP</button>
+          </form>
+          <div class="import-status" id="import-status" role="status">
+            No import running.
+          </div>
+          <div class="progress" id="import-progress-wrap" hidden>
+            <div class="progress-bar" id="import-progress"></div>
+          </div>
+          <p class="hint">
+            GitHub import clones with the Git CLI, so it needs internet once.
+            Local folder and ZIP imports work fully offline. After indexing,
+            every question is answered from the local SQLite database.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Imported repositories</h2>
+            <button type="button" class="link" id="refresh-repos">Refresh</button>
+          </div>
+          <div id="imported-repos">
+            <p class="hint">None imported yet.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>What I know</h2>
+          <dl class="kv">
+            <dt>Facts</dt><dd id="fact-count">—</dd>
+            <dt>Rules</dt><dd id="rule-count">—</dd>
+            <dt>Static repos</dt><dd id="repo-count">—</dd>
+            <dt>Imported</dt><dd id="imported-count">—</dd>
+          </dl>
+          <p class="hint" id="engine-hint">Checking engine…</p>
+        </div>
+        <div class="card">
+          <h2>Last answer</h2>
+          <div class="meta" id="last-meta">
+            <p class="hint">No answer yet.</p>
+          </div>
+          <div class="sources" id="last-sources"></div>
+        </div>
+        <div class="card">
+          <h2>Data source</h2>
+          <p class="hint">
+            The four static repositories are a frozen snapshot of the Phase 1
+            index. Imported repositories are indexed locally into SQLite when
+            you add them. Their detailed answers come from that local index,
+            never from GitHub at question time.
+          </p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

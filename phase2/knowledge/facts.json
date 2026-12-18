@@ -1,0 +1,861 @@
+{
+  "schema_version": 1,
+  "description": "Verified RepoRAG facts and a frozen snapshot of the Phase 1 index. Add only facts you can verify.",
+  "facts": [
+    {
+      "id": "F001",
+      "atom": [
+        "app_name",
+        "RepoRAG"
+      ],
+      "source": "README.md",
+      "text": "The application name is RepoRAG."
+    },
+    {
+      "id": "F002",
+      "atom": [
+        "app_type",
+        "RepoRAG",
+        "GitHub repository assistant"
+      ],
+      "source": "README.md",
+      "text": "RepoRAG is a GitHub repository assistant that uses retrieval-augmented generation in Phase 1."
+    },
+    {
+      "id": "F003",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "FastAPI"
+      ],
+      "source": "backend/requirements.txt; backend/app/main.py",
+      "text": "Phase 1 RepoRAG uses FastAPI."
+    },
+    {
+      "id": "F004",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "Python"
+      ],
+      "source": "backend/app/",
+      "text": "Phase 1 RepoRAG uses Python."
+    },
+    {
+      "id": "F005",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "React"
+      ],
+      "source": "frontend/package.json",
+      "text": "Phase 1 RepoRAG uses React."
+    },
+    {
+      "id": "F006",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "TypeScript"
+      ],
+      "source": "frontend/src/",
+      "text": "Phase 1 RepoRAG uses TypeScript."
+    },
+    {
+      "id": "F007",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "Vite"
+      ],
+      "source": "frontend/package.json; frontend/vite.config.ts",
+      "text": "Phase 1 RepoRAG uses Vite."
+    },
+    {
+      "id": "F008",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "Tailwind CSS"
+      ],
+      "source": "frontend/tailwind.config.js",
+      "text": "Phase 1 RepoRAG uses Tailwind CSS."
+    },
+    {
+      "id": "F009",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "SQLite"
+      ],
+      "source": "backend/app/storage/database.py",
+      "text": "Phase 1 RepoRAG uses SQLite."
+    },
+    {
+      "id": "F010",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "sentence-transformers/all-MiniLM-L6-v2"
+      ],
+      "source": "backend/app/core/config.py; backend/app/services/embedding_service.py",
+      "text": "Phase 1 RepoRAG uses sentence-transformers/all-MiniLM-L6-v2."
+    },
+    {
+      "id": "F011",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "Ollama"
+      ],
+      "source": "backend/app/providers/ollama_provider.py",
+      "text": "Phase 1 RepoRAG uses Ollama."
+    },
+    {
+      "id": "F012",
+      "atom": [
+        "uses_technology",
+        "RepoRAG",
+        "Gemini"
+      ],
+      "source": "backend/app/providers/gemini_provider.py",
+      "text": "Phase 1 RepoRAG uses Gemini."
+    },
+    {
+      "id": "F013",
+      "atom": [
+        "uses_provider",
+        "RepoRAG",
+        "Ollama"
+      ],
+      "source": "backend/app/providers/ollama_provider.py",
+      "text": "Phase 1 RepoRAG can use Ollama as an LLM provider."
+    },
+    {
+      "id": "F014",
+      "atom": [
+        "uses_provider",
+        "RepoRAG",
+        "Gemini"
+      ],
+      "source": "backend/app/providers/gemini_provider.py",
+      "text": "Phase 1 RepoRAG can use Gemini as an LLM provider."
+    },
+    {
+      "id": "F015",
+      "atom": [
+        "has_feature",
+        "RepoRAG",
+        "Index public GitHub repositories"
+      ],
+      "source": "README.md; backend/app/api/repositories.py",
+      "text": "Phase 1 RepoRAG has this feature: Index public GitHub repositories."
+    },
+    {
+      "id": "F016",
+      "atom": [
+        "has_feature",
+        "RepoRAG",
+        "Ask questions about indexed source code"
+      ],
+      "source": "README.md; backend/app/api/chat.py",
+      "text": "Phase 1 RepoRAG has this feature: Ask questions about indexed source code."
+    },
+    {
+      "id": "F017",
+      "atom": [
+        "has_feature",
+        "RepoRAG",
+        "Return file and line citations"
+      ],
+      "source": "README.md; backend/app/services/chat_service.py",
+      "text": "Phase 1 RepoRAG has this feature: Return file and line citations."
+    },
+    {
+      "id": "F018",
+      "atom": [
+        "has_feature",
+        "RepoRAG",
+        "Persist repository indexes"
+      ],
+      "source": "README.md; backend/app/storage/database.py",
+      "text": "Phase 1 RepoRAG has this feature: Persist repository indexes."
+    },
+    {
+      "id": "F019",
+      "atom": [
+        "has_feature",
+        "RepoRAG",
+        "Use Ollama for local LLM answers"
+      ],
+      "source": "README.md; backend/app/providers/ollama_provider.py",
+      "text": "Phase 1 RepoRAG has this feature: Use Ollama for local LLM answers."
+    },
+    {
+      "id": "F020",
+      "atom": [
+        "has_feature",
+        "RepoRAG",
+        "Use Gemini API for answers"
+      ],
+      "source": "README.md; backend/app/providers/gemini_provider.py",
+      "text": "Phase 1 RepoRAG has this feature: Use Gemini API for answers."
+    },
+    {
+      "id": "F021",
+      "atom": [
+        "limitation",
+        "RepoRAG",
+        "Public GitHub repositories only"
+      ],
+      "source": "README.md",
+      "text": "Phase 1 RepoRAG limitation: Public GitHub repositories only."
+    },
+    {
+      "id": "F022",
+      "atom": [
+        "limitation",
+        "RepoRAG",
+        "No authentication or authorization"
+      ],
+      "source": "README.md",
+      "text": "Phase 1 RepoRAG limitation: No authentication or authorization."
+    },
+    {
+      "id": "F023",
+      "atom": [
+        "limitation",
+        "RepoRAG",
+        "No real-time repository updates; reindex manually"
+      ],
+      "source": "README.md",
+      "text": "Phase 1 RepoRAG limitation: No real-time repository updates; reindex manually."
+    },
+    {
+      "id": "F024",
+      "atom": [
+        "limitation",
+        "RepoRAG",
+        "GitHub API rate limits apply without a token"
+      ],
+      "source": "README.md",
+      "text": "Phase 1 RepoRAG limitation: GitHub API rate limits apply without a token."
+    },
+    {
+      "id": "F025",
+      "atom": [
+        "limitation",
+        "RepoRAG",
+        "Some binary or obfuscated files are skipped"
+      ],
+      "source": "README.md",
+      "text": "Phase 1 RepoRAG limitation: Some binary or obfuscated files are skipped."
+    },
+    {
+      "id": "F026",
+      "atom": [
+        "phase",
+        "Phase 1",
+        "Uses retrieval-augmented generation with Ollama or Gemini"
+      ],
+      "source": "README.md; backend/app/services/chat_service.py",
+      "text": "Phase 1 uses retrieval-augmented generation and an LLM provider."
+    },
+    {
+      "id": "F027",
+      "atom": [
+        "phase",
+        "Phase 2",
+        "Uses facts, IF-THEN rules and a hand-written inference engine"
+      ],
+      "source": "Assignment PDF; phase2/README.md",
+      "text": "Phase 2 uses facts, IF-THEN rules and a hand-written inference engine, without an LLM."
+    },
+    {
+      "id": "F028",
+      "atom": [
+        "works_offline",
+        "Phase 2",
+        "yes"
+      ],
+      "source": "phase2/README.md",
+      "text": "The Phase 2 assistant is designed to work without an internet connection."
+    },
+    {
+      "id": "F029",
+      "atom": [
+        "requires_internet_for_indexing",
+        "Phase 1",
+        "yes"
+      ],
+      "source": "backend/app/services/github_service.py",
+      "text": "Phase 1 needs internet access to index a GitHub repository."
+    },
+    {
+      "id": "F030",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "GET",
+        "/api/health"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes GET /api/health."
+    },
+    {
+      "id": "F031",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "POST",
+        "/api/repositories/index"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes POST /api/repositories/index."
+    },
+    {
+      "id": "F032",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "GET",
+        "/api/repositories"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes GET /api/repositories."
+    },
+    {
+      "id": "F033",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "GET",
+        "/api/repositories/{repo_id}"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes GET /api/repositories/{repo_id}."
+    },
+    {
+      "id": "F034",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "GET",
+        "/api/repositories/{repo_id}/files"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes GET /api/repositories/{repo_id}/files."
+    },
+    {
+      "id": "F035",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "POST",
+        "/api/repositories/{repo_id}/chat"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes POST /api/repositories/{repo_id}/chat."
+    },
+    {
+      "id": "F036",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "POST",
+        "/api/repositories/{repo_id}/search"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes POST /api/repositories/{repo_id}/search."
+    },
+    {
+      "id": "F037",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "GET",
+        "/api/providers"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes GET /api/providers."
+    },
+    {
+      "id": "F038",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "POST",
+        "/api/providers/test"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes POST /api/providers/test."
+    },
+    {
+      "id": "F039",
+      "atom": [
+        "exposes_endpoint",
+        "RepoRAG",
+        "DELETE",
+        "/api/repositories/{repo_id}"
+      ],
+      "source": "backend/app/api/",
+      "text": "Phase 1 RepoRAG exposes DELETE /api/repositories/{repo_id}."
+    },
+    {
+      "id": "F040",
+      "atom": [
+        "indexed_repository",
+        "aj005px/Movie-Recommender"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "The Phase 1 index contains the repository aj005px/Movie-Recommender."
+    },
+    {
+      "id": "F041",
+      "atom": [
+        "repo_owner",
+        "aj005px/Movie-Recommender",
+        "aj005px"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Movie-Recommender is owned by aj005px."
+    },
+    {
+      "id": "F042",
+      "atom": [
+        "repo_description",
+        "aj005px/Movie-Recommender",
+        "A movie recommendation model that suggests movies based on user choices using content-based filtering and cosine similarity."
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "Description of aj005px/Movie-Recommender: A movie recommendation model that suggests movies based on user choices using content-based filtering and cosine similarity."
+    },
+    {
+      "id": "F043",
+      "atom": [
+        "repo_default_branch",
+        "aj005px/Movie-Recommender",
+        "main"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Movie-Recommender uses the default branch main."
+    },
+    {
+      "id": "F044",
+      "atom": [
+        "repo_file_count",
+        "aj005px/Movie-Recommender",
+        3
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Movie-Recommender has 3 indexed files."
+    },
+    {
+      "id": "F045",
+      "atom": [
+        "repo_chunk_count",
+        "aj005px/Movie-Recommender",
+        6
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Movie-Recommender has 6 indexed chunks."
+    },
+    {
+      "id": "F046",
+      "atom": [
+        "repo_indexed_at",
+        "aj005px/Movie-Recommender",
+        "2026-10-21 10:00:03"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Movie-Recommender was indexed at 2026-10-21 10:00:03."
+    },
+    {
+      "id": "F047",
+      "atom": [
+        "repo_language_count",
+        "aj005px/Movie-Recommender",
+        "markdown",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Movie-Recommender has 1 indexed markdown file(s)."
+    },
+    {
+      "id": "F048",
+      "atom": [
+        "repo_language_count",
+        "aj005px/Movie-Recommender",
+        "python",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Movie-Recommender has 1 indexed python file(s)."
+    },
+    {
+      "id": "F049",
+      "atom": [
+        "repo_language_count",
+        "aj005px/Movie-Recommender",
+        "text",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Movie-Recommender has 1 indexed text file(s)."
+    },
+    {
+      "id": "F050",
+      "atom": [
+        "indexed_repository",
+        "aj005px/Transformer_from_scratch"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "The Phase 1 index contains the repository aj005px/Transformer_from_scratch."
+    },
+    {
+      "id": "F051",
+      "atom": [
+        "repo_owner",
+        "aj005px/Transformer_from_scratch",
+        "aj005px"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Transformer_from_scratch is owned by aj005px."
+    },
+    {
+      "id": "F052",
+      "atom": [
+        "repo_description",
+        "aj005px/Transformer_from_scratch",
+        "A custom Word2Vec and multi-layer Transformer pipeline built from scratch in pure NumPy."
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "Description of aj005px/Transformer_from_scratch: A custom Word2Vec and multi-layer Transformer pipeline built from scratch in pure NumPy."
+    },
+    {
+      "id": "F053",
+      "atom": [
+        "repo_default_branch",
+        "aj005px/Transformer_from_scratch",
+        "main"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Transformer_from_scratch uses the default branch main."
+    },
+    {
+      "id": "F054",
+      "atom": [
+        "repo_file_count",
+        "aj005px/Transformer_from_scratch",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Transformer_from_scratch has 1 indexed files."
+    },
+    {
+      "id": "F055",
+      "atom": [
+        "repo_chunk_count",
+        "aj005px/Transformer_from_scratch",
+        2
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Transformer_from_scratch has 2 indexed chunks."
+    },
+    {
+      "id": "F056",
+      "atom": [
+        "repo_indexed_at",
+        "aj005px/Transformer_from_scratch",
+        "2026-10-21 10:02:32"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Transformer_from_scratch was indexed at 2026-10-21 10:02:32."
+    },
+    {
+      "id": "F057",
+      "atom": [
+        "repo_language_count",
+        "aj005px/Transformer_from_scratch",
+        "markdown",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/Transformer_from_scratch has 1 indexed markdown file(s)."
+    },
+    {
+      "id": "F058",
+      "atom": [
+        "indexed_repository",
+        "aj005px/raccoon-os"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "The Phase 1 index contains the repository aj005px/raccoon-os."
+    },
+    {
+      "id": "F059",
+      "atom": [
+        "repo_owner",
+        "aj005px/raccoon-os",
+        "aj005px"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/raccoon-os is owned by aj005px."
+    },
+    {
+      "id": "F060",
+      "atom": [
+        "repo_description",
+        "aj005px/raccoon-os",
+        "A custom Linux OS built from scratch with LFS 12.4 + Xfce desktop"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "Description of aj005px/raccoon-os: A custom Linux OS built from scratch with LFS 12.4 + Xfce desktop"
+    },
+    {
+      "id": "F061",
+      "atom": [
+        "repo_default_branch",
+        "aj005px/raccoon-os",
+        "main"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/raccoon-os uses the default branch main."
+    },
+    {
+      "id": "F062",
+      "atom": [
+        "repo_file_count",
+        "aj005px/raccoon-os",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/raccoon-os has 1 indexed files."
+    },
+    {
+      "id": "F063",
+      "atom": [
+        "repo_chunk_count",
+        "aj005px/raccoon-os",
+        2
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/raccoon-os has 2 indexed chunks."
+    },
+    {
+      "id": "F064",
+      "atom": [
+        "repo_indexed_at",
+        "aj005px/raccoon-os",
+        "2026-10-21 10:10:28"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/raccoon-os was indexed at 2026-10-21 10:10:28."
+    },
+    {
+      "id": "F065",
+      "atom": [
+        "repo_language_count",
+        "aj005px/raccoon-os",
+        "markdown",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "aj005px/raccoon-os has 1 indexed markdown file(s)."
+    },
+    {
+      "id": "F066",
+      "atom": [
+        "indexed_repository",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "The Phase 1 index contains the repository krishnaik06/The-Grand-Complete-Data-Science-Materials."
+    },
+    {
+      "id": "F067",
+      "atom": [
+        "repo_owner",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "krishnaik06"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials is owned by krishnaik06."
+    },
+    {
+      "id": "F068",
+      "atom": [
+        "repo_default_branch",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "main"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials uses the default branch main."
+    },
+    {
+      "id": "F069",
+      "atom": [
+        "repo_file_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        443
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 443 indexed files."
+    },
+    {
+      "id": "F070",
+      "atom": [
+        "repo_chunk_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        2536
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 2536 indexed chunks."
+    },
+    {
+      "id": "F071",
+      "atom": [
+        "repo_indexed_at",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "2026-10-21 10:09:54"
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials was indexed at 2026-10-21 10:09:54."
+    },
+    {
+      "id": "F072",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "css",
+        9
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 9 indexed css file(s)."
+    },
+    {
+      "id": "F073",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "html",
+        26
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 26 indexed html file(s)."
+    },
+    {
+      "id": "F074",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "json",
+        7
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 7 indexed json file(s)."
+    },
+    {
+      "id": "F075",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "markdown",
+        60
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 60 indexed markdown file(s)."
+    },
+    {
+      "id": "F076",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "python",
+        213
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 213 indexed python file(s)."
+    },
+    {
+      "id": "F077",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "sql",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 1 indexed sql file(s)."
+    },
+    {
+      "id": "F078",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "text",
+        104
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 104 indexed text file(s)."
+    },
+    {
+      "id": "F079",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "toml",
+        1
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 1 indexed toml file(s)."
+    },
+    {
+      "id": "F080",
+      "atom": [
+        "repo_language_count",
+        "krishnaik06/The-Grand-Complete-Data-Science-Materials",
+        "yaml",
+        22
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "krishnaik06/The-Grand-Complete-Data-Science-Materials has 22 indexed yaml file(s)."
+    },
+    {
+      "id": "F081",
+      "atom": [
+        "repo_count",
+        4
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "The Phase 1 index contains 4 repositories."
+    },
+    {
+      "id": "F082",
+      "atom": [
+        "total_file_count",
+        448
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "The Phase 1 index contains 448 files in total."
+    },
+    {
+      "id": "F083",
+      "atom": [
+        "total_chunk_count",
+        2546
+      ],
+      "source": "data/reporag.db snapshot (repositories and files tables)",
+      "text": "The Phase 1 index contains 2546 chunks in total."
+    },
+    {
+      "id": "F084",
+      "atom": [
+        "snapshot_date",
+        "2026-12-09"
+      ],
+      "source": "data/reporag.db snapshot date",
+      "text": "The repository counts are a snapshot taken on 2026-12-09 and are not live GitHub facts."
+    }
+  ]
+}

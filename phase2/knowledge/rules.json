@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "description": "18 GitHub Assistant domain rules. Every rule is grounded in the verified facts in facts.json. All head variables also appear in the body.",
+  "rules": [
+    {
+      "id": "R01",
+      "head": ["technology_used", "?app", "?tech"],
+      "body": [["uses_technology", "?app", "?tech"]],
+      "explanation": "If the knowledge base says an application uses a technology, then that technology is used by the application."
+    },
+    {
+      "id": "R02",
+      "head": ["capability", "?app", "?feature"],
+      "body": [["has_feature", "?app", "?feature"]],
+      "explanation": "If an application has a feature fact, then that feature is one of its capabilities."
+    },
+    {
+      "id": "R03",
+      "head": ["provider_supported", "?app", "?provider"],
+      "body": [["uses_provider", "?app", "?provider"]],
+      "explanation": "If an application uses a provider, then that provider is supported by the application."
+    },
+    {
+      "id": "R04",
+      "head": ["local_llm_supported", "?app"],
+      "body": [["provider_supported", "?app", "Ollama"]],
+      "explanation": "If Ollama is a supported provider, then the application supports a local LLM workflow."
+    },
+    {
+      "id": "R05",
+      "head": ["cloud_llm_supported", "?app"],
+      "body": [["provider_supported", "?app", "Gemini"]],
+      "explanation": "If Gemini is a supported provider, then the application supports a cloud LLM workflow."
+    },
+    {
+      "id": "R06",
+      "head": ["llm_powered", "?app"],
+      "body": [["provider_supported", "?app", "?provider"]],
+      "explanation": "If an application supports any LLM provider, then the application is LLM-powered."
+    },
+    {
+      "id": "R07",
+      "head": ["multi_provider_support", "?app"],
+      "body": [
+        ["provider_supported", "?app", "Ollama"],
+        ["provider_supported", "?app", "Gemini"]
+      ],
+      "explanation": "If Ollama and Gemini are both supported, then the application has multi-provider support."
+    },
+    {
+      "id": "R08",
+      "head": ["offline_capable", "Phase 2"],
+      "body": [["works_offline", "Phase 2", "yes"]],
+      "explanation": "If Phase 2 is marked as working offline, then Phase 2 is offline capable."
+    },
+    {
+      "id": "R09",
+      "head": ["indexing_requires_internet", "Phase 1"],
+      "body": [["requires_internet_for_indexing", "Phase 1", "yes"]],
+      "explanation": "If Phase 1 requires internet for indexing, then Phase 1 indexing requires internet access."
+    },
+    {
+      "id": "R10",
+      "head": ["public_repo_assistant", "?app"],
+      "body": [
+        ["capability", "?app", "Index public GitHub repositories"],
+        ["limitation", "?app", "Public GitHub repositories only"]
+      ],
+      "explanation": "If an application can index public repositories and is limited to public repositories, then it is a public-repository assistant."
+    },
+    {
+      "id": "R11",
+      "head": ["manual_reindex_required", "?app"],
+      "body": [["limitation", "?app", "No real-time repository updates; reindex manually"]],
+      "explanation": "If the application has the no-real-time-updates limitation, then manual reindexing is required for updates."
+    },
+    {
+      "id": "R12",
+      "head": ["auth_not_supported", "?app"],
+      "body": [["limitation", "?app", "No authentication or authorization"]],
+      "explanation": "If the application has the no-authentication limitation, then authentication is not supported."
+    },
+    {
+      "id": "R13",
+      "head": ["api_available", "?app"],
+      "body": [["exposes_endpoint", "?app", "?method", "?path"]],
+      "explanation": "If the application exposes at least one HTTP endpoint, then an API is available."
+    },
+    {
+      "id": "R14",
+      "head": ["repo_is_indexed", "?repo"],
+      "body": [["indexed_repository", "?repo"]],
+      "explanation": "If a repository appears in the indexed-repository facts, then the repository is indexed."
+    },
+    {
+      "id": "R15",
+      "head": ["repo_owned_by", "?repo", "?owner"],
+      "body": [["repo_owner", "?repo", "?owner"]],
+      "explanation": "If a repository-owner fact exists, then the repository is owned by that owner."
+    },
+    {
+      "id": "R16",
+      "head": ["repo_supports_language", "?repo", "?lang"],
+      "body": [["repo_language_count", "?repo", "?lang", "?count"]],
+      "explanation": "If a repository has an indexed file count for a language, then the repository supports that language."
+    },
+    {
+      "id": "R17",
+      "head": ["repo_is_python", "?repo"],
+      "body": [["repo_supports_language", "?repo", "python"]],
+      "explanation": "If a repository supports Python, then it is a Python repository."
+    },
+    {
+      "id": "R18",
+      "head": ["repo_is_documented", "?repo"],
+      "body": [["repo_supports_language", "?repo", "markdown"]],
+      "explanation": "If a repository supports Markdown, then it is a documented repository."
+    }
+  ]
+}

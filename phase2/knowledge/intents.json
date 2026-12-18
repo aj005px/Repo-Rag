@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "description": "Intent examples and high-precision regular expressions. Add paraphrases here when testing.",
+  "intents": [
+    {
+      "name": "why",
+      "patterns": [
+        "^(why|why\\?|why did you (say|answer) that\\??|how do you know( that)?\\??)$"
+      ],
+      "examples": [
+        "why",
+        "why?",
+        "why did you answer that",
+        "how do you know that",
+        "explain that answer"
+      ]
+    },
+    {
+      "name": "help",
+      "patterns": [
+        "\\b(help|commands|what can you (do|answer)|supported questions|what can i ask)\\b"
+      ],
+      "examples": [
+        "help",
+        "what can you do",
+        "what can I ask you",
+        "list your commands",
+        "show supported questions"
+      ]
+    },
+    {
+      "name": "reset",
+      "patterns": [
+        "\\b(reset|clear (the )?(chat|conversation)|start over|new conversation)\\b"
+      ],
+      "examples": [
+        "reset",
+        "clear the chat",
+        "start over",
+        "new conversation"
+      ]
+    },
+    {
+      "name": "greeting",
+      "patterns": [
+        "^(hi|hello|hey|good (morning|afternoon|evening))\\b"
+      ],
+      "examples": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening"
+      ]
+    },
+    {
+      "name": "list_repositories",
+      "patterns": [
+        "\\b(list|show|which|what)\\b.*\\b(repos|repositories)\\b",
+        "\\bindexed repositories\\b"
+      ],
+      "examples": [
+        "list repositories",
+        "show indexed repositories",
+        "which repositories are indexed",
+        "what repos do you know",
+        "list all repos"
+      ]
+    },
+    {
+      "name": "repo_most_files",
+      "patterns": [
+        "\\b(most|largest|biggest|highest)\\b.*\\bfiles?\\b"
+      ],
+      "examples": [
+        "which repository has the most files",
+        "which repo has the largest number of files",
+        "what repository has the highest file count",
+        "biggest repository by files"
+      ]
+    },
+    {
+      "name": "repo_most_chunks",
+      "patterns": [
+        "\\b(most|largest|biggest|highest)\\b.*\\bchunks?\\b"
+      ],
+      "examples": [
+        "which repository has the most chunks",
+        "which repo has the largest number of chunks",
+        "what repository has the highest chunk count",
+        "biggest repository by chunks"
+      ]
+    },
+    {
+      "name": "repo_file_count",
+      "patterns": [
+        "\\b(how many|number of|count)\\b.*\\bfiles?\\b",
+        "\\bfiles?\\b.*\\b(how many|number|count)\\b"
+      ],
+      "examples": [
+        "how many files does Movie-Recommender have",
+        "number of files in Movie-Recommender",
+        "file count for Movie-Recommender",
+        "how many indexed files are in the data science repository"
+      ]
+    },
+    {
+      "name": "repo_chunk_count",
+      "patterns": [
+        "\\b(how many|number of|count)\\b.*\\bchunks?\\b",
+        "\\bchunks?\\b.*\\b(how many|number|count)\\b"
+      ],
+      "examples": [
+        "how many chunks does Movie-Recommender have",
+        "number of chunks in Movie-Recommender",
+        "chunk count for Movie-Recommender",
+        "how many indexed chunks are in the data science repository"
+      ]
+    },
+    {
+      "name": "repo_owner",
+      "patterns": [
+        "\\b(who owns|owner of|owned by|repository owner)\\b"
+      ],
+      "examples": [
+        "who owns Movie-Recommender",
+        "owner of Movie-Recommender",
+        "who is the owner of the data science repository",
+        "which user owns raccoon-os"
+      ]
+    },
+    {
+      "name": "repo_architecture",
+      "patterns": [
+        "\\b(architecture|architectural)\\b",
+        "\\b(summarize|summarise|overview of|high[- ]level)\\b.*\\b(repo|repository|project|codebase)\\b"
+      ],
+      "examples": [
+        "summarize the architecture of owner/repo",
+        "what is the architecture of the repository",
+        "give me a high level overview of the codebase",
+        "explain the architecture"
+      ]
+    },
+    {
+      "name": "repo_structure",
+      "patterns": [
+        "\\b(structure|tree|layout|organi[sz]ation)\\b",
+        "\\b(how is)\\b.*\\b(organized|structured)\\b"
+      ],
+      "examples": [
+        "show the structure of owner/repo",
+        "what is the directory structure",
+        "show the repository tree",
+        "project layout",
+        "how is the repository organized"
+      ]
+    },
+    {
+      "name": "repo_list_directory",
+      "patterns": [
+        "\\b(list|show|what is|what's|contents? of|files? in)\\b.*\\b(directory|folder|dir)\\b",
+        "\\b(directory|folder|dir)\\b.*\\b(list|contents?|files?)\\b",
+        "\\b(list|show)\\b.*\\b(files?|contents?)\\b.*\\b(in|inside|under)\\b"
+      ],
+      "examples": [
+        "list the src directory in owner/repo",
+        "what is in the src folder",
+        "show the contents of the tests directory",
+        "list files in src",
+        "what files are in the docs folder"
+      ]
+    },
+    {
+      "name": "repo_find_files",
+      "patterns": [
+        "\\b(find|locate|search)\\b.*\\bfiles?\\b",
+        "\\bwhich files?\\b",
+        "\\bfiles?\\b.*\\b(matching|named|called|containing)\\b"
+      ],
+      "examples": [
+        "find files matching *.py in owner/repo",
+        "find a file named app.py",
+        "locate files called README.md",
+        "which files contain config",
+        "search for files with the name test"
+      ]
+    },
+    {
+      "name": "repo_explain_file",
+      "patterns": [
+        "\\b(explain|describe)\\b.*\\bfile\\b",
+        "\\bwhat does\\b.*\\.(py|js|ts|tsx|jsx|java|go|rs|c|cpp|cs|rb|php|html|css|md)\\b.*\\bdo\\b",
+        "\\bwhat is in\\b.*\\bfile\\b"
+      ],
+      "examples": [
+        "explain file src/app.py in owner/repo",
+        "explain src/main.py",
+        "describe the file src/utils.js",
+        "what does app.py do",
+        "what is in the file README.md"
+      ]
+    },
+    {
+      "name": "repo_find_symbols",
+      "patterns": [
+        "\\b(find|search|list|show)\\b.*\\b(functions?|methods?|classes?|symbols?)\\b",
+        "\\b(functions?|methods?|classes?|symbols?)\\b.*\\b(named|called|defined)\\b"
+      ],
+      "examples": [
+        "find functions named main in owner/repo",
+        "search for classes called User",
+        "list the functions in owner/repo",
+        "show class definitions",
+        "find symbol train"
+      ]
+    },
+    {
+      "name": "repo_dependencies",
+      "patterns": [
+        "\\b(dependencies|dependency|third[- ]party|packages?|libraries)\\b",
+        "\\bwhat\\b.*\\b(requirements|deps)\\b"
+      ],
+      "examples": [
+        "what dependencies does owner/repo use",
+        "list the dependencies",
+        "what packages does the project need",
+        "show third party libraries",
+        "what are the requirements"
+      ]
+    },
+    {
+      "name": "repo_description",
+      "patterns": [
+        "\\b(what is|describe|description of|tell me about)\\b.*\\b(repo|repository|project)\\b",
+        "\\bdescribe\\b"
+      ],
+      "examples": [
+        "what is Movie-Recommender about",
+        "describe the Movie-Recommender repository",
+        "description of Transformer_from_scratch",
+        "tell me about the raccoon-os repo",
+        "describe the data science project"
+      ]
+    },
+    {
+      "name": "repo_language",
+      "patterns": [
+        "\\b(what|which)\\b.*\\blanguages?\\b",
+        "\\bwritten in\\b",
+        "\\blanguages?\\b.*\\buse\\b",
+        "\\b(use|uses|using)\\b.*\\b(python|javascript|typescript|markdown|html|css|json|yaml|toml|sql|text)\\b"
+      ],
+      "examples": [
+        "what language is Movie-Recommender written in",
+        "which languages does the data science repository use",
+        "what languages are in raccoon-os",
+        "is Transformer_from_scratch written in Python",
+        "what programming language does Movie-Recommender use"
+      ]
+    },
+    {
+      "name": "project_technology",
+      "patterns": [
+        "\\b(tech|technology|stack|framework|frameworks|built with)\\b"
+      ],
+      "examples": [
+        "what technology does RepoRAG use",
+        "what is the technology stack",
+        "which frameworks are used",
+        "what is RepoRAG built with",
+        "what database does RepoRAG use"
+      ]
+    },
+    {
+      "name": "project_features",
+      "patterns": [
+        "\\b(features?|what can (it|reporag) do|capabilities)\\b"
+      ],
+      "examples": [
+        "what are the features",
+        "what can RepoRAG do",
+        "list the features of RepoRAG",
+        "what are the capabilities of the assistant"
+      ]
+    },
+    {
+      "name": "project_endpoints",
+      "patterns": [
+        "\\b(api|endpoints?|routes?|urls?)\\b"
+      ],
+      "examples": [
+        "what API endpoints exist",
+        "list the endpoints",
+        "show the routes",
+        "what URL do I use to chat",
+        "which API path lists repositories"
+      ]
+    },
+    {
+      "name": "project_limitations",
+      "patterns": [
+        "\\b(limitations?|limits?|restrictions?|not support(ed)?|private repos?|authentication|rate limit)\\b"
+      ],
+      "examples": [
+        "what are the limitations",
+        "can I index a private repository",
+        "does RepoRAG support authentication",
+        "what are the restrictions",
+        "are there GitHub rate limits"
+      ]
+    },
+    {
+      "name": "project_providers",
+      "patterns": [
+        "\\b(providers?|ollama|gemini|llms?|models?)\\b"
+      ],
+      "examples": [
+        "which providers are supported",
+        "does RepoRAG use Ollama",
+        "does RepoRAG use Gemini",
+        "what LLM models can I use",
+        "which model provider is available"
+      ]
+    },
+    {
+      "name": "offline_status",
+      "patterns": [
+        "\\b(offline|without (the )?internet|internet connection|network connection)\\b"
+      ],
+      "examples": [
+        "does Phase 2 work offline",
+        "can it work without internet",
+        "is an internet connection needed",
+        "does the chatbot need the network"
+      ]
+    },
+    {
+      "name": "phase_comparison",
+      "patterns": [
+        "\\bphase ?1\\b",
+        "\\bphase ?2\\b",
+        "\\bdifference\\b",
+        "\\bcompare\\b",
+        "\\bcomparison\\b"
+      ],
+      "examples": [
+        "what is the difference between Phase 1 and Phase 2",
+        "compare Phase 1 and Phase 2",
+        "what does Phase 2 use",
+        "what does Phase 1 use",
+        "explain the two phases"
+      ]
+    },
+    {
+      "name": "rule_question",
+      "patterns": [
+        "\\b(is|are|does|do|can|will|should)\\b.*\\b(eligible|pass|qualify|supported|allowed|true|false|prove|rule|inference)\\b"
+      ],
+      "examples": [
+        "is the student eligible",
+        "can this repo pass the rule",
+        "does the rule prove this",
+        "is this allowed by the rules",
+        "should this be inferred"
+      ]
+    }
+  ]
+}
